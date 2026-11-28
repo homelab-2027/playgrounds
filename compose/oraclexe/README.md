@@ -29,3 +29,11 @@ docker logs -f oracle
 ```bash
 docker exec -it oracle sqlplus appuser/AppPass123@localhost/FREEPDB1
 ```
+
+### Deleting the database
+
+To stop and remove the database container and its associated volumes, run:
+
+```bash
+docker-compose down -v
+```
