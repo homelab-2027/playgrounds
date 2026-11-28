@@ -1,4 +1,4 @@
-# Vault and MongoDB Compose Lab
+# Vault and MongoDB Compose
 
 This project uses `compose.yml` to run two Vault instances in development mode and a MongoDB database. Vault 1 is exposed at `http://localhost:8200`, Vault 2 at `http://localhost:8202`, and MongoDB at `localhost:27017`. All services share the `vault-nw` Compose network.
 
